@@ -1,0 +1,31 @@
+{
+  "games": [
+    {
+      "game_number": 1,
+      "difficulty": "Medium",
+      "attempts": 6,
+      "score": 50,
+      "result": "Won",
+      "timestamp": "2026-12-01 18:03:23"
+    }
+  ],
+  "files_analyzed": 3,
+  "recent_activity": [
+    {
+      "description": "Word Analyzer - Pasted Text (1492 words)",
+      "timestamp": "2026-12-01 18:04:32"
+    },
+    {
+      "description": "Word Analyzer - Pasted Text (18 words)",
+      "timestamp": "2026-12-01 18:04:09"
+    },
+    {
+      "description": "Number Game (Medium) - Won | Score: 50 (6 attempts)",
+      "timestamp": "2026-12-01 18:03:23"
+    },
+    {
+      "description": "Word Analyzer - sample.txt (90 words)",
+      "timestamp": "2026-12-01 10:53:27"
+    }
+  ]
+}
